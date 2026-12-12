@@ -55,6 +55,20 @@ generalization benchmark and powers the current multi-site demo.
 | **Four-site LOSO evaluation (NYU, USM, UCLA, UM)** | **529** | **0.7872** |
 | Broader ABIDE I 20-site LOSO experiment | 1,102 | 0.7298 |
 
+### Cheap baseline
+
+A plain logistic regression on the same kind of input (Fisher z CC200 connectivity, no graph,
+no site adversary) does about as well. Script and output: [`baselines/`](baselines/).
+
+| Evaluation | Subjects | LR pooled ROC AUC | LR mean per site | GCN |
+|---|---:|---:|---:|---:|
+| Four sites (NYU, USM, UCLA, UM), C = 0.01 | 484 | 0.7763 | 0.8079 | 0.7872 (529) |
+| All 17 site groups, C = 0.01 | 1,035 | 0.7434 | 0.736 | 0.7298 (1,102, 20 sites) |
+
+The baseline drops subjects whose files failed to download and groups the UCLA, UM and
+Leuven sub-sites, so its subject counts differ from the GCN rows. Read it as "the GCN does
+not clearly beat a linear model", not as an exact head to head.
+
 The two rows describe different evaluation scopes and should not be pooled or
 treated as interchangeable. Each LOSO fold trains without the evaluation site.
 ABIDE II external evaluation is planned but has not yet been reported.

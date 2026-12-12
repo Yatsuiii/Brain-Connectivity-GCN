@@ -1,0 +1,4 @@
+4site C 0.001 n 484 mean 0.8094 pooled 0.7749 {'NYU': 0.753, 'USM': 0.877, 'UCLA': 0.807, 'UM': 0.801}
+4site C 0.01 n 484 mean 0.8079 pooled 0.7763 {'NYU': 0.751, 'USM': 0.882, 'UCLA': 0.803, 'UM': 0.796}
+4site C 0.1 n 484 mean 0.8067 pooled 0.7768 {'NYU': 0.747, 'USM': 0.881, 'UCLA': 0.804, 'UM': 0.794}
+allsite n 1035 groups 17 mean 0.736 pooled 0.7434
